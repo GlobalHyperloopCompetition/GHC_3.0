@@ -58,7 +58,7 @@ const trackData = [
         what: "Your proposal: what you will bring and demonstrate.",
         pages: "6 pages per subsystem group, 24 in total",
         guide: "https://drive.google.com/file/d/10L3fs21eNY0b342vM7fDhPuOmjWr3yNF/view?usp=sharing",
-        submit: null,
+        submit: "https://forms.gle/Hmt2yquJDyNMwRbB8",
       },
       {
         code: "SBT",
@@ -67,7 +67,7 @@ const trackData = [
         what: "Tests done, DPS compliance, procedures, datasheets.",
         pages: "40 pages in total",
         guide: "https://drive.google.com/file/d/1lISuZEYfpINBGWGQzG0F87q7w0gSC3Gj/view?usp=sharing",
-        submit: null,
+        submit: "https://forms.gle/cExvB9raTg7nD6AZ9",
       },
       {
         code: "CDR",
@@ -76,7 +76,7 @@ const trackData = [
         what: "Full design, analysis, safety case, track and logistics.",
         pages: "80 pages in total, appendix up to 20 more",
         guide: "https://drive.google.com/file/d/1gJ_QpFm0rmr9AwZyPkGPLbaK1F0hEBFq/view?usp=sharing",
-        submit: null,
+        submit: "https://forms.gle/ATiYcv1Ndk23icRbA",
       },
     ],
     reference: [
@@ -106,7 +106,7 @@ const trackData = [
         what: "Your first design: concept, subsystems, safety, plan.",
         pages: "2 pages for the introduction and 6 pages per subsystem group, 26 in total",
         guide: "https://drive.google.com/file/d/1p0ilQlWY9gkWpe9NqwTgYLP-sm54CJge/view?usp=sharing",
-        submit: null,
+        submit: "https://forms.gle/FEweW1zvfZ5WhkKo8",
       },
       {
         code: "FDS",
@@ -115,7 +115,7 @@ const trackData = [
         what: "The complete design with analysis, budget and risks.",
         pages: "90 pages in total",
         guide: "https://drive.google.com/file/d/1rSPfoKr8hdpK_8Jp17dujBSiRyZHHcZ9/view?usp=sharing",
-        submit: null,
+        submit: "https://forms.gle/ZWFrvLpBEGpbUot59",
       },
     ],
     reference: [],
@@ -133,7 +133,7 @@ const trackData = [
         what: "Problem, category, method and expected outcome. One per topic.",
         pages: "10 pages",
         guide: "https://drive.google.com/file/d/1cG9N_3mJVMnt235acFkQM2RaexJXebDO/view?usp=sharing",
-        submit: null,
+        submit: "https://forms.gle/eFf1RaxJxSkvaURy9",
       },
       {
         code: "FRR",
@@ -142,7 +142,7 @@ const trackData = [
         what: "Findings and conclusions. One per topic.",
         pages: "40 pages",
         guide: "https://drive.google.com/file/d/1M3sBRFSJBaIo9uQfK9zJVaVXwIoQZw98/view?usp=sharing",
-        submit: null,
+        submit: "https://forms.gle/P6vAtKWCHvpCUhUE8",
       },
     ],
     reference: [
