@@ -16,7 +16,7 @@ export default function HomeHero() {
       {/* BACKGROUND GLOW LAYERS */}
       <div className="absolute -top-40 -left-40 w-[520px] h-[520px] bg-purple-600/20 rounded-full blur-[160px] animate-pulse" />
       <div className="absolute bottom-0 right-0 w-[480px] h-[480px] bg-indigo-500/20 rounded-full blur-[170px] animate-pulse" />
-      
+
       {/* DARK GRADIENT OVERLAY */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-black/40 to-black/90" />
 
@@ -77,7 +77,7 @@ export default function HomeHero() {
               "
             >
               <VariableProximity
-                label="Global Hyperloop Competition"
+                label="Global Hyperloop Competition 2027 at IIT Madras"
                 className="variable-proximity-demo"
                 fromFontVariationSettings="'wght' 400, 'opsz' 12"
                 toFontVariationSettings="'wght' 1000, 'opsz' 48"
@@ -94,12 +94,24 @@ export default function HomeHero() {
             {/* LEFT CONTENT */}
             <div className="flex flex-col gap-6 text-center md:text-left">
 
+
               {/* TAGLINE */}
               <h2 className="relative font-bold text-base sm:text-lg lg:text-3xl drop-shadow-[0_0_30px_rgba(180,120,255,0.7)]">
                 <span className="relative z-10">
-                  It's an event, where innovation knows no bounds!
+                  A Global Platform for Hyperloop Innovation
                 </span>
               </h2>
+
+              {/* SEO DESCRIPTION */}
+              <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-gray-300 max-w-xl mx-auto md:mx-0">
+                The Global Hyperloop Competition (GHC) brings together
+                student teams from around the world to design, develop
+                and demonstrate innovative Hyperloop technologies.
+                Hosted by IIT Madras, GHC 3.0 aims to accelerate the
+                future of high-speed, sustainable transportation through
+                engineering, research and innovation.
+              </p>
+
 
               {/* ROTATING TEXT */}
               <div className="flex justify-center md:justify-start">
@@ -206,7 +218,8 @@ export default function HomeHero() {
                 {/* EVENT DETAILS */}
                 <div className="space-y-2 text-center md:text-left">
 
-                  <h2 className="font-semibold text-sm sm:text-base lg:text-lg">
+
+                  <p className="font-semibold text-sm sm:text-base lg:text-lg">
                     <TextType
                       text={['January 4th, 5th & 6th, 2027']}
                       typingSpeed={65}
@@ -214,9 +227,9 @@ export default function HomeHero() {
                       showCursor
                       cursorCharacter="_"
                     />
-                  </h2>
+                  </p>
 
-                  <h2 className="font-semibold text-sm sm:text-base lg:text-lg">
+                  <p className="font-semibold text-sm sm:text-base lg:text-lg">
                     <TextType
                       text={['IIT Madras, Chennai.']}
                       typingSpeed={65}
@@ -224,7 +237,8 @@ export default function HomeHero() {
                       showCursor
                       cursorCharacter="_"
                     />
-                  </h2>
+                  </p>
+
 
                 </div>
 

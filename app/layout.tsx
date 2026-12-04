@@ -1,3 +1,4 @@
+
 import type { Metadata, Viewport } from "next";
 import Providers from "./Provider";
 import SessionWraper from "../components/SessionWraper";
@@ -5,12 +6,71 @@ import SiteMain from "../components/SiteMain";
 import "./globals.css";
 
 import { Inter } from "next/font/google";
+
 const inter = Inter({ subsets: ["latin"] });
 
+const siteUrl = "https://ghciitm.com";
+
+const description =
+  "The Global Hyperloop Competition at IIT Madras brings together student teams worldwide to design, build and demonstrate innovative Hyperloop technologies. Explore GHC 3.0, competition tracks and event information.";
+
 export const metadata: Metadata = {
-  title: "Global Hyperloop Competition",
-  description:
-    "Welcome to the Global Hyperloop Competition - a cutting-edge challenge that brings together innovators, engineers, and visionaries from around the world to revolutionize transportation. Join us in pushing the boundaries of high-speed, sustainable travel. #HyperloopInnovation",
+  metadataBase: new URL(siteUrl),
+
+  title: {
+    default: "Global Hyperloop Competition 2027 | IIT Madras",
+    template: "%s | Global Hyperloop Competition",
+  },
+
+  description,
+
+  alternates: {
+    canonical: "/",
+  },
+
+  keywords: [
+    "Global Hyperloop Competition",
+    "GHC 3.0",
+    "Hyperloop Competition",
+    "Hyperloop Engineering",
+    "IIT Madras",
+    "Student Engineering Competition",
+  ],
+
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    siteName: "Global Hyperloop Competition",
+    title: "Global Hyperloop Competition 2027 | IIT Madras",
+    description,
+    locale: "en_IN",
+    images: [
+      {
+        url: "/home-hero.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Global Hyperloop Competition at IIT Madras",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Global Hyperloop Competition 2027 | IIT Madras",
+    description,
+    images: ["/home-hero.jpeg"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    },
+  },
+
   icons: {
     icon: "/favicon.jpg",
   },
@@ -30,11 +90,7 @@ export default function RootLayout({
       <body className={inter.className}>
         <SessionWraper>
           <Providers>
-
-            <SiteMain>
-              {children}
-            </SiteMain>
-
+            <SiteMain>{children}</SiteMain>
           </Providers>
         </SessionWraper>
       </body>
