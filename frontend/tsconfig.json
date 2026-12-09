@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "allowJs": true,
+    "baseUrl": "..",
+    "paths": {
+      "@/*": ["./*"],
+      "next/link": ["./frontend/src/compat/next-link.tsx"],
+      "next/image": ["./frontend/src/compat/next-image.tsx"],
+      "next/navigation": ["./frontend/src/compat/next-navigation.ts"],
+      "next-auth/react": ["./frontend/src/compat/next-auth-react.tsx"]
+    }
+  },
+  "include": [
+    "src",
+    "../app/**/*.tsx",
+    "../components/**/*.{ts,tsx,js,jsx}",
+    "../utils/**/*.{ts,tsx,js,jsx}",
+    "../firebase/config.ts"
+  ],
+  "exclude": ["../app/api", "../node_modules", "../.next"]
+}

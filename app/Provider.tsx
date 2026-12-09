@@ -5,7 +5,7 @@ import { ReactNode } from "react";
 import { ChakraProvider } from "@chakra-ui/react";
 import { QueryClientProvider } from "react-query";
 import { queryClient } from "@/utils/queryClient";
-import customTheme from "@/utils/theme"; // Ensure this path is correct
+import customTheme from "@/utils/theme";
 
 interface ProvidersProps {
   children: ReactNode;
@@ -14,9 +14,7 @@ interface ProvidersProps {
 const Providers: React.FC<ProvidersProps> = ({ children }) => {
   return (
     <QueryClientProvider client={queryClient}>
-      <ChakraProvider theme={customTheme}>
-        {children}
-      </ChakraProvider>
+      <ChakraProvider theme={customTheme}>{children}</ChakraProvider>
     </QueryClientProvider>
   );
 };

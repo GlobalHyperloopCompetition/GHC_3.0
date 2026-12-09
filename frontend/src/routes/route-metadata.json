@@ -1,0 +1,131 @@
+{
+  "/": {
+    "title": "Global Hyperloop Competition 2027 | IIT Madras",
+    "description": "The Global Hyperloop Competition at IIT Madras brings together student teams worldwide to design, build and demonstrate innovative Hyperloop technologies. Explore GHC 3.0, competition tracks and event information.",
+    "canonical": "/",
+    "openGraphTitle": "Global Hyperloop Competition 2027 | IIT Madras",
+    "openGraphDescription": "The Global Hyperloop Competition at IIT Madras brings together student teams worldwide to design, build and demonstrate innovative Hyperloop technologies. Explore GHC 3.0, competition tracks and event information.",
+    "robots": "index, follow, max-image-preview:large"
+  },
+  "/about/activity": {
+    "title": "Our Activities | Global Hyperloop Competition",
+    "description": "Explore the outreach, initiatives, events and social media activities of the Global Hyperloop Competition at IIT Madras. Stay connected with our community and latest updates.",
+    "canonical": "/about/activity",
+    "openGraphTitle": "Our Activities | Global Hyperloop Competition",
+    "openGraphDescription": "Discover the activities, initiatives and community engagement of the Global Hyperloop Competition."
+  },
+  "/about/mission": {
+    "title": "Our Mission | Global Hyperloop Competition",
+    "description": "Discover the mission and vision of the Global Hyperloop Competition at IIT Madras, and how we aim to advance sustainable, high-speed transportation through student innovation and engineering.",
+    "canonical": "/about/mission",
+    "openGraphTitle": "Our Mission | Global Hyperloop Competition",
+    "openGraphDescription": "Learn about the vision behind the Global Hyperloop Competition and its mission to advance Hyperloop innovation."
+  },
+  "/about/team": {
+    "title": "Our Team | Global Hyperloop Competition",
+    "description": "Meet the team behind the Global Hyperloop Competition at IIT Madras. Discover the people working together to bring an international Hyperloop engineering competition to life.",
+    "canonical": "/about/team",
+    "openGraphTitle": "Our Team | Global Hyperloop Competition",
+    "openGraphDescription": "Meet the organisers and team driving the Global Hyperloop Competition at IIT Madras."
+  },
+  "/admin/registrations": {
+    "title": "Admin | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/admin/view-files": {
+    "title": "Admin | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/admin/view-users": {
+    "title": "Admin | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/categories": {
+    "title": "Competition Categories | Global Hyperloop Competition",
+    "description": "Explore the competition categories of GHC 3.0 at IIT Madras. Discover the engineering challenges, Hyperloop technologies and opportunities for student teams to compete internationally.",
+    "canonical": "/categories",
+    "openGraphTitle": "Competition Categories | Global Hyperloop Competition",
+    "openGraphDescription": "Explore the engineering categories and challenges at the Global Hyperloop Competition 3.0."
+  },
+  "/contact": {
+    "title": "Contact Us | Global Hyperloop Competition",
+    "description": "Get in touch with the Global Hyperloop Competition team at IIT Madras for queries about GHC 3.0, registrations, partnerships, participation and event-related information.",
+    "canonical": "/contact",
+    "openGraphTitle": "Contact Us | Global Hyperloop Competition",
+    "openGraphDescription": "Contact the GHC team at IIT Madras for competition, registration and collaboration enquiries."
+  },
+  "/dashboard": {
+    "title": "Dashboard | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/dashboard/profile": {
+    "title": "Dashboard | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/dashboard/settings": {
+    "title": "Dashboard | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/dashboard/submission1": {
+    "title": "Dashboard | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/dashboard/submission2": {
+    "title": "Dashboard | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/dashboard/submission3": {
+    "title": "Dashboard | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/documents": {
+    "title": "Official Documents & Guidelines | Global Hyperloop Competition",
+    "description": "Access official Global Hyperloop Competition documents, participation guidelines, technical requirements, rules and resources for GHC 3.0 at IIT Madras.",
+    "canonical": "/documents",
+    "openGraphTitle": "Official Documents | Global Hyperloop Competition",
+    "openGraphDescription": "Find official competition documents, technical guidelines, rules and resources for GHC 3.0."
+  },
+  "/events/ghc1.0": {
+    "title": "GHC 1.0 – Inaugural Edition | Global Hyperloop Competition",
+    "description": "Explore the inaugural edition of the Global Hyperloop Competition at IIT Madras. Discover the event's history, milestones and contributions to the development of Hyperloop technology.",
+    "canonical": "/events/ghc1.0",
+    "openGraphTitle": "GHC 1.0 | Global Hyperloop Competition",
+    "openGraphDescription": "Look back at the inaugural edition of the Global Hyperloop Competition and its milestones."
+  },
+  "/events/lecture-series": {
+    "title": "Hyperloop Lecture Series | Global Hyperloop Competition",
+    "description": "Explore the Global Hyperloop Competition's lecture series featuring insights, knowledge and discussions on Hyperloop technology, engineering, innovation and the future of sustainable transportation.",
+    "canonical": "/events/lecture-series",
+    "openGraphTitle": "Lecture Series | Global Hyperloop Competition",
+    "openGraphDescription": "Discover talks and learning opportunities covering Hyperloop engineering and future transportation technologies."
+  },
+  "/fetchuid": {
+    "title": "Global Hyperloop Competition 2027 | IIT Madras"
+  },
+  "/gallery/ghc-2025": {
+    "title": "GHC 2025 Gallery | Global Hyperloop Competition",
+    "description": "Explore photos and highlights from the Global Hyperloop Competition 2025. Relive the teams, engineering demonstrations and memorable moments from the competition.",
+    "canonical": "/gallery/ghc-2025",
+    "openGraphTitle": "GHC 2025 Gallery | Global Hyperloop Competition",
+    "openGraphDescription": "Browse highlights and memorable moments from the Global Hyperloop Competition 2025."
+  },
+  "/gallery/ghc-2026": {
+    "title": "GHC 2026 Gallery | Global Hyperloop Competition",
+    "description": "View photos, highlights and memorable moments from GHC 2.0, the Global Hyperloop Competition 2026 hosted by IIT Madras.",
+    "canonical": "/gallery/ghc-2026",
+    "openGraphTitle": "GHC 2026 Gallery | Global Hyperloop Competition",
+    "openGraphDescription": "Relive GHC 2.0 through photographs and highlights from the 2026 competition."
+  },
+  "/login": {
+    "title": "Login | Global Hyperloop Competition",
+    "robots": "noindex, follow"
+  },
+  "/signup": {
+    "title": "Register for GHC 3.0 | Global Hyperloop Competition",
+    "description": "Register your team for the Global Hyperloop Competition 3.0 at IIT Madras, taking place January 4–6, 2027. Explore the opportunity to participate in an international Hyperloop engineering competition.",
+    "canonical": "/signup",
+    "openGraphTitle": "Register for GHC 3.0 | IIT Madras",
+    "openGraphDescription": "Take part in the Global Hyperloop Competition 3.0 at IIT Madras, January 4–6, 2027.",
+    "robots": "noindex, follow"
+  }
+}
