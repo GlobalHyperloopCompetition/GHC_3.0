@@ -9,7 +9,7 @@ import {
   where,
 } from "firebase/firestore";
 import { db } from "../firebase/config";
-import { clearSession, readSessionToken, setSession } from "./auth";
+import { readSessionToken } from "./auth";
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null;

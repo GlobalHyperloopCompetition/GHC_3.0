@@ -15,21 +15,14 @@
     "noUnusedLocals": false,
     "noUnusedParameters": false,
     "allowJs": true,
-    "baseUrl": "..",
     "paths": {
-      "@/*": ["./*"],
-      "next/link": ["./frontend/src/compat/next-link.tsx"],
-      "next/image": ["./frontend/src/compat/next-image.tsx"],
-      "next/navigation": ["./frontend/src/compat/next-navigation.ts"],
-      "next-auth/react": ["./frontend/src/compat/next-auth-react.tsx"]
+      "@/*": ["./src/*"],
+      "next/link": ["./src/compat/next-link.tsx"],
+      "next/image": ["./src/compat/next-image.tsx"],
+      "next/navigation": ["./src/compat/next-navigation.ts"],
+      "next-auth/react": ["./src/compat/next-auth-react.tsx"]
     }
   },
-  "include": [
-    "src",
-    "../app/**/*.tsx",
-    "../components/**/*.{ts,tsx,js,jsx}",
-    "../utils/**/*.{ts,tsx,js,jsx}",
-    "../firebase/config.ts"
-  ],
-  "exclude": ["../app/api", "../node_modules", "../.next"]
+  "include": ["src", "../firebase/config.ts"],
+  "exclude": ["../node_modules"]
 }

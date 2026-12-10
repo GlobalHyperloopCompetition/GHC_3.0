@@ -1,7 +1,6 @@
 import cookieParser from "cookie-parser";
 import cors from "cors";
 import express from "express";
-import { OAuth2Client } from "google-auth-library";
 import {
   collection,
   getDocs,
@@ -14,7 +13,6 @@ import {
   clearSession,
   googleClient,
   setSession,
-  sessionCookieOptions,
   type SessionUser,
 } from "./auth";
 import {

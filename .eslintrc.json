@@ -1,10 +1,30 @@
 {
-  "extends": "next",
+  "root": true,
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "module",
+    "ecmaFeatures": { "jsx": true }
+  },
+  "env": { "browser": true, "node": true, "es2022": true },
+  "plugins": ["@typescript-eslint", "react-hooks"],
+  "extends": [
+    "eslint:recommended",
+    "plugin:@typescript-eslint/recommended",
+    "plugin:react-hooks/recommended"
+  ],
+  "ignorePatterns": ["node_modules/", "public/", "dist-server/"],
   "rules": {
-    "react/no-unescaped-entities": "off",
-    "@next/next/no-page-custom-font": "off",
-    "semi": "off", // Disable semicolon rule
-    "@typescript-eslint/explicit-module-boundary-types": "off", // Disable explicit return types
-    "no-console": "off" // Disable console.log rule
+    // TypeScript already reports undefined identifiers.
+    "no-undef": "off",
+    "semi": "off",
+    "@typescript-eslint/explicit-module-boundary-types": "off",
+    "no-console": "off",
+    // A leading underscore marks bindings that are unused on purpose
+    // (e.g. Next.js-only props stripped in frontend/src/compat/).
+    "@typescript-eslint/no-unused-vars": [
+      "error",
+      { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import routeMetadata from "../src/routes/route-metadata.json" with { type: "json" };
+import routeMetadata from "../src/app/routes/route-metadata.json" with { type: "json" };
 
 const frontendRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repositoryRoot = path.resolve(frontendRoot, "..");

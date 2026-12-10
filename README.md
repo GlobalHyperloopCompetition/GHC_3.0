@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Global Hyperloop Competition (GHC) 3.0 website
 
-## Getting Started
+The website for the Global Hyperloop Competition at IIT Madras (https://ghciitm.com).
 
-First, run the development server:
+- **Frontend:** React 18, TypeScript and Vite, with React Router for routing. Styling uses Chakra UI and Tailwind CSS together, plus a few plain `.css` files.
+- **API:** Node.js and Express (`server/`). It handles Google sign-in through an HTTP-only session cookie.
+- **Data:** Firebase Firestore and Storage.
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # frontend at http://localhost:5173
+npm run dev:api    # API at http://127.0.0.1:3001 (Vite proxies /api to it)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Scripts
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Script | What it does |
+| --- | --- |
+| `npm run dev` | Vite dev server for the frontend |
+| `npm run dev:api` | Express API with watch mode |
+| `npm run build` | Production build into `public/vite/`, plus one static HTML file per route with its SEO tags |
+| `npm start` | Preview the production build |
+| `npm run start:api` | Run the API |
+| `npm run typecheck:web` | Type-check the frontend |
+| `npm run build:server` | Type-check the API |
+| `npm test` | Run the tests (Vitest) |
+| `npm run lint` | Run ESLint |
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## Project structure
 
-## Learn More
+```text
+├── frontend/
+│   ├── index.html              # HTML shell with default SEO and social-sharing tags
+│   ├── vite.config.mts         # aliases, env mapping, /api proxy, build output
+│   ├── scripts/                # post-build: writes an HTML file per route
+│   └── src/
+│       ├── main.tsx            # entry point: providers, router, global CSS
+│       ├── app/
+│       │   ├── providers/      # Chakra, React Query and session providers
+│       │   └── routes/         # route table, per-route <head> metadata
+│       ├── pages/              # one component per route, grouped by area
+│       ├── components/
+│       │   ├── layout/         # Navbar, Footer, SiteMain, Loading
+│       │   ├── ui/             # reusable visual-effect components
+│       │   └── sections/       # page sections, grouped by page (home, about, events)
+│       ├── constants/          # editable content: dates, document links, people, logos
+│       ├── hooks/              # React hooks (useGetTeam)
+│       ├── services/           # API calls and the React Query client
+│       ├── lib/                # small helpers and the Firebase client import
+│       ├── theme/              # Chakra UI theme
+│       ├── styles/             # global CSS (Tailwind layers, CSS variables, fonts)
+│       └── compat/             # stand-ins for next/link, next/image,
+│                               # next/navigation and next-auth/react (see below)
+├── server/                     # Express API (auth and the /api/* routes)
+├── firebase/config.ts          # Firebase client, shared by the frontend and the server
+├── public/                     # static assets, served from the site root (/logo.webp etc.)
+└── tailwind.config.ts, postcss.config.mjs, components.json
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Conventions
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Imports:** `@/` points to `frontend/src`. Use `@/…` for imports that leave the current folder, and `./…` for files in the same folder.
+- **Adding a page:**
+  1. Create the component in `src/pages/<area>/`.
+  2. Register it in `src/app/routes/AppRoutes.tsx`.
+  3. Add its title and description to `src/app/routes/route-metadata.json`.
+- **Content updates:** deadlines, Google Drive links, advisors, organisers and supporter logos live in `src/constants/`.
+- **Next.js-style imports:** the app was migrated from Next.js, so some files still import `next/link`, `next/image`, `next/navigation` or `next-auth/react`. Vite redirects these to the small stand-ins in `src/compat/`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Environment variables
 
-## Deploy on Vercel
+Copy `frontend/.env.example` and fill it in. The existing `NEXT_PUBLIC_*` names still work, and Vite reads them from `.env` in the repository root.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Frontend** (these become part of the browser bundle, so never put secrets here):
+- `VITE_FIREBASE_*` or `NEXT_PUBLIC_*`: Firebase web config.
+- `VITE_API_URL` or `NEXT_PUBLIC_API_URL`: base URL for email/password login.
+- `VITE_API_PROXY_TARGET`: where the dev server sends `/api`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+**API server:**
+- `GOOGLE_ID`, `GOOGLE_SECRET`, `GOOGLE_CALLBACK_URL`: Google OAuth credentials.
+- `NEXTAUTH_SECRET`: the session signing secret.
+- `WEB_ORIGIN`: the allowed CORS origin.
+- `PORT`: the port to listen on.
+- The Firebase `NEXT_PUBLIC_*` variables.
+
+The API does not load `.env` itself. Set these variables in the shell or on the host before starting it.

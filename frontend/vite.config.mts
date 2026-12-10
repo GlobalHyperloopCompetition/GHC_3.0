@@ -26,7 +26,7 @@ export default defineConfig(({ mode }) => {
           find: "next-auth/react",
           replacement: path.join(frontendRoot, "src/compat/next-auth-react.tsx"),
         },
-        { find: "@", replacement: repositoryRoot },
+        { find: "@", replacement: path.join(frontendRoot, "src") },
       ],
     },
     define: {
