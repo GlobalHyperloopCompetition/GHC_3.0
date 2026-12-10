@@ -101,16 +101,6 @@ export default function HomeHero() {
                 </span>
               </h2>
 
-              {/* SEO DESCRIPTION */}
-              <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-gray-300 max-w-xl mx-auto md:mx-0">
-                The Global Hyperloop Competition (GHC) brings together
-                student teams from around the world to design, develop
-                and demonstrate innovative Hyperloop technologies.
-                Hosted by IIT Madras, GHC 3.0 aims to accelerate the
-                future of high-speed, sustainable transportation through
-                engineering, research and innovation.
-              </p>
-
 
               {/* ROTATING TEXT */}
               <div className="flex justify-center md:justify-start">
