@@ -20,7 +20,7 @@ npm run dev:api    # API at http://127.0.0.1:3001 (Vite proxies /api to it)
 | --- | --- |
 | `npm run dev` | Vite dev server for the frontend |
 | `npm run dev:api` | Express API with watch mode |
-| `npm run build` | Production build into `public/vite/`, plus one static HTML file per route with its SEO tags |
+| `npm run build` | Production build into `dist/` (including everything in `public/`), plus one static HTML file per route with its SEO tags |
 | `npm start` | Preview the production build |
 | `npm run start:api` | Run the API |
 | `npm run typecheck:web` | Type-check the frontend |
@@ -86,3 +86,9 @@ Copy `frontend/.env.example` and fill it in. The existing `NEXT_PUBLIC_*` names 
 - The Firebase `NEXT_PUBLIC_*` variables.
 
 The API does not load `.env` itself. Set these variables in the shell or on the host before starting it.
+
+## Deployment (Vercel)
+
+`vercel.json` sets the Vite preset, `npm run build` and the `dist` output folder, so the Vercel dashboard needs no overrides. Real files (assets, `public/` images and the per-route HTML pages) are served first. Any other URL falls back to `index.html`, so the app shows its 404 page. `/api/*` is excluded from that fallback.
+
+Add the frontend environment variables in Vercel's project settings. The Express API (`server/`) is **not** deployed by Vercel and needs its own host. Login, signup, contact, newsletter and submissions depend on it.

@@ -5,7 +5,7 @@ import routeMetadata from "../src/app/routes/route-metadata.json" with { type: "
 
 const frontendRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repositoryRoot = path.resolve(frontendRoot, "..");
-const outputRoot = path.join(repositoryRoot, "public", "vite");
+const outputRoot = path.join(repositoryRoot, "dist");
 const template = await readFile(path.join(outputRoot, "index.html"), "utf8");
 const siteUrl = "https://ghciitm.com";
 

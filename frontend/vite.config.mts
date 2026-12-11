@@ -11,7 +11,7 @@ export default defineConfig(({ mode }) => {
 
   return {
     root: frontendRoot,
-    base: mode === "production" ? "/vite/" : "/",
+    base: "/",
     publicDir: path.join(repositoryRoot, "public"),
     plugins: [react()],
     resolve: {
@@ -62,9 +62,8 @@ export default defineConfig(({ mode }) => {
       },
     },
     build: {
-      outDir: path.join(repositoryRoot, "public", "vite"),
+      outDir: path.join(repositoryRoot, "dist"),
       emptyOutDir: true,
-      copyPublicDir: false,
     },
   };
 });
